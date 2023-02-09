@@ -7,3 +7,5 @@ Txtic is a plugin for [JetBrains IDEs](https://www.jetbrains.com/) dedicated to 
 **Default shortcut: `ctrl + alt + X`.**
 
 ## Table of contents
+
+- [Commands](https://github.com/asmoker/txtic/wiki/Commands)
