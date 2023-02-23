@@ -13,3 +13,4 @@
 | `da` / `del_all` | regex: regex expression **(Java)** | `da,\d` | A123bcD -> AbcD |
 | `rf` / `rep_first` | regex: regex expression **(Java)** <br/> replacement: replacement str | `rf,\d,-` | A123bcD -> A-23bcD |
 | `ra` / `rep_all` | regex: regex expression **(Java)** <br/> replacement: replacement str | `ra,\d,-` | A123bcD -> A---bcD |
+| `p` / `paste` | regex: regex expression **(Java)** | Clipboard text: A,B,C<br/>Command: `p,,` | 1\|<br/>2\|<br/>3\| <br/> ↓ <br/> 1A\|<br/>2B\|<br/>3C\| |
