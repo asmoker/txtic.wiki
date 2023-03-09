@@ -15,3 +15,4 @@
 | `ra` / `rep_all` | regex: regex expression **(Java)** <br/> replacement: replacement str | `ra,\d,-` | A123bcD -> A---bcD |
 | `p` / `paste` | regex: regex expression **(Java)** | Clipboard text: A,B,C<br/>Command: `p,,` | 1\|<br/>2\|<br/>3\| <br/> ↓ <br/> 1A\|<br/>2B\|<br/>3C\| |
 | `rp` / `repeat` | value: str <br/> [times=2]: repeat times | `rp,*,10` |  -> ********** | 
+| `pangu` | | `pangu` | 今天是2023年03月09日Thursday还有一天就放假了。-> 今天是 2023 年 03 月 09 日 Thursday 还有一天就放假了。|
