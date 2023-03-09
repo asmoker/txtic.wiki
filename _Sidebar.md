@@ -1,5 +1,0 @@
-- [Commands](https://github.com/asmoker/txtic/wiki/Commands)
-    - [Commands](https://github.com/asmoker/txtic/wiki/Commands)
-    - [Commands](https://github.com/asmoker/txtic/wiki/Commands)
-- [Commands](https://github.com/asmoker/txtic/wiki/Commands)
-    - [Commands](https://github.com/asmoker/txtic/wiki/Commands)
