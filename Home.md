@@ -9,3 +9,4 @@ Txtic is a plugin for [JetBrains IDEs](https://www.jetbrains.com/) dedicated to 
 ## Table of contents
 
 - [Commands](https://github.com/asmoker/txtic/wiki/Commands)
+- [Demos](https://github.com/asmoker/txtic/wiki/Demos)
