@@ -135,3 +135,16 @@
 1. `p2m`
 
     ![p2m](https://github.com/asmoker/txtic/assets/5378517/94504fc4-1431-4f83-b8b0-858feb9152a1)
+
+## myip
+
+1. `myip`
+
+    ![myip](https://github.com/asmoker/txtic/assets/5378517/78b1846b-dc36-4ef2-a76d-4ac4642329b0)
+
+## carbon
+
+1. `carbon`
+
+    ![carbon](https://github.com/asmoker/txtic/assets/5378517/6b286142-3f40-4986-92fa-ce47cce16688)
+
